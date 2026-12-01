@@ -90,6 +90,48 @@
    ],
    "novita": [
     {
+     "id": "versione-3-5",
+     "versione": "3.5.0",
+     "data": "2026-12-01",
+     "titolo": "Le novità della 3.5",
+     "descrizione": "Moduli a mano in gruppo, scavalco da 90 cm, colonna montante a mano su due piani, sonde, fornitore nel Listino e preventivo di sola fornitura.",
+     "durata": 106.9,
+     "video": "Novita_Capomastro_Soffitti_radianti_3_5_0_versione_3_5_web.mp4",
+     "sottotitoli": "Novita_Capomastro_Soffitti_radianti_3_5_0_versione_3_5.vtt",
+     "locandina": "locandina_novita_soffitti_radianti_3_5_0_versione_3_5.webp",
+     "capitoli": [
+      {
+       "titolo": "Apertura",
+       "inizio": 0.0
+      },
+      {
+       "titolo": "Moduli a mano, più liberi",
+       "inizio": 7.95
+      },
+      {
+       "titolo": "Collettori e scavalco",
+       "inizio": 29.91
+      },
+      {
+       "titolo": "Due piani: colonna montante",
+       "inizio": 48.51
+      },
+      {
+       "titolo": "Regolazione",
+       "inizio": 65.4
+      },
+      {
+       "titolo": "Prezzi e ordini",
+       "inizio": 83.76
+      },
+      {
+       "titolo": "Chiusura",
+       "inizio": 101.11
+      }
+     ],
+     "ordine": 1
+    },
+    {
      "id": "versione-3-4",
      "versione": "3.4.0",
      "data": "2026-11-27",
